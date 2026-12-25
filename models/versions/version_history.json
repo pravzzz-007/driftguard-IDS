@@ -1,0 +1,1064 @@
+[
+  {
+    "version": "v1",
+    "model_path": "models\\versions\\adaptive_v1.pkl",
+    "position": 0,
+    "timestamp": "warmup_end",
+    "file_name": "Mon-Wed",
+    "trigger": "initial_warmup",
+    "rolling_metrics": {}
+  },
+  {
+    "version": "v2",
+    "model_path": "models\\versions\\adaptive_v2.pkl",
+    "position": 3871,
+    "timestamp": "2017-07-06 09:22:00",
+    "file_name": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.9925,
+      "f1_attack": 0.1176,
+      "recall_attack": 0.0714
+    }
+  },
+  {
+    "version": "v3",
+    "model_path": "models\\versions\\adaptive_v3.pkl",
+    "position": 18015,
+    "timestamp": "2017-07-06 10:39:00",
+    "file_name": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.974,
+      "f1_attack": 0.5667,
+      "recall_attack": 0.7907
+    }
+  },
+  {
+    "version": "v4",
+    "model_path": "models\\versions\\adaptive_v4.pkl",
+    "position": 23935,
+    "timestamp": "2017-07-06 11:22:00",
+    "file_name": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.999,
+      "f1_attack": 0.0,
+      "recall_attack": 0.0
+    }
+  },
+  {
+    "version": "v5",
+    "model_path": "models\\versions\\adaptive_v5.pkl",
+    "position": 24771,
+    "timestamp": "2017-07-06 11:32:00",
+    "file_name": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.999,
+      "f1_attack": 0.0,
+      "recall_attack": 0.0
+    }
+  },
+  {
+    "version": "v6",
+    "model_path": "models\\versions\\adaptive_v6.pkl",
+    "position": 104575,
+    "timestamp": "2017-07-07 10:09:00",
+    "file_name": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.9925,
+      "f1_attack": 0.0,
+      "recall_attack": 0.0
+    }
+  },
+  {
+    "version": "v7",
+    "model_path": "models\\versions\\adaptive_v7.pkl",
+    "position": 111094,
+    "timestamp": "2017-07-07 10:30:00",
+    "file_name": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.9845,
+      "f1_attack": 0.0,
+      "recall_attack": 0.0
+    }
+  },
+  {
+    "version": "v8",
+    "model_path": "models\\versions\\adaptive_v8.pkl",
+    "position": 111423,
+    "timestamp": "2017-07-07 10:32:00",
+    "file_name": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.9795,
+      "f1_attack": 0.0,
+      "recall_attack": 0.0
+    }
+  },
+  {
+    "version": "v9",
+    "model_path": "models\\versions\\adaptive_v9.pkl",
+    "position": 113119,
+    "timestamp": "2017-07-07 10:38:00",
+    "file_name": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.963,
+      "f1_attack": 0.0,
+      "recall_attack": 0.0
+    }
+  },
+  {
+    "version": "v10",
+    "model_path": "models\\versions\\adaptive_v10.pkl",
+    "position": 114367,
+    "timestamp": "2017-07-07 10:46:00",
+    "file_name": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.9505,
+      "f1_attack": 0.4343,
+      "recall_attack": 0.304
+    }
+  },
+  {
+    "version": "v11",
+    "model_path": "models\\versions\\adaptive_v11.pkl",
+    "position": 114748,
+    "timestamp": "2017-07-07 10:51:00",
+    "file_name": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.939,
+      "f1_attack": 0.5271,
+      "recall_attack": 0.4198
+    }
+  },
+  {
+    "version": "v12",
+    "model_path": "models\\versions\\adaptive_v12.pkl",
+    "position": 115423,
+    "timestamp": "2017-07-07 10:54:00",
+    "file_name": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.9475,
+      "f1_attack": 0.5714,
+      "recall_attack": 0.5147
+    }
+  },
+  {
+    "version": "v13",
+    "model_path": "models\\versions\\adaptive_v13.pkl",
+    "position": 138591,
+    "timestamp": "2017-07-07 13:59:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.983,
+      "f1_attack": 0.4516,
+      "recall_attack": 0.4375
+    }
+  },
+  {
+    "version": "v14",
+    "model_path": "models\\versions\\adaptive_v14.pkl",
+    "position": 141106,
+    "timestamp": "2017-07-07 14:14:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.9875,
+      "f1_attack": 0.1935,
+      "recall_attack": 0.2727
+    }
+  },
+  {
+    "version": "v15",
+    "model_path": "models\\versions\\adaptive_v15.pkl",
+    "position": 143199,
+    "timestamp": "2017-07-07 14:25:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.996,
+      "f1_attack": 0.7333,
+      "recall_attack": 0.6111
+    }
+  },
+  {
+    "version": "v16",
+    "model_path": "models\\versions\\adaptive_v16.pkl",
+    "position": 147583,
+    "timestamp": "2017-07-07 14:51:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.987,
+      "f1_attack": 0.1333,
+      "recall_attack": 0.0769
+    }
+  },
+  {
+    "version": "v17",
+    "model_path": "models\\versions\\adaptive_v17.pkl",
+    "position": 158591,
+    "timestamp": "2017-07-07 14:53:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.987,
+      "f1_attack": 0.9935,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v18",
+    "model_path": "models\\versions\\adaptive_v18.pkl",
+    "position": 159223,
+    "timestamp": "2017-07-07 14:53:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.971,
+      "f1_attack": 0.9853,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v19",
+    "model_path": "models\\versions\\adaptive_v19.pkl",
+    "position": 159615,
+    "timestamp": "2017-07-07 14:54:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.884,
+      "f1_attack": 0.9384,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v20",
+    "model_path": "models\\versions\\adaptive_v20.pkl",
+    "position": 161185,
+    "timestamp": "2017-07-07 14:54:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.8625,
+      "f1_attack": 0.9262,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v21",
+    "model_path": "models\\versions\\adaptive_v21.pkl",
+    "position": 162719,
+    "timestamp": "2017-07-07 14:54:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.972,
+      "f1_attack": 0.9858,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v22",
+    "model_path": "models\\versions\\adaptive_v22.pkl",
+    "position": 165861,
+    "timestamp": "2017-07-07 14:54:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.99,
+      "f1_attack": 0.995,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v23",
+    "model_path": "models\\versions\\adaptive_v23.pkl",
+    "position": 168351,
+    "timestamp": "2017-07-07 14:55:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.977,
+      "f1_attack": 0.9884,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v24",
+    "model_path": "models\\versions\\adaptive_v24.pkl",
+    "position": 171487,
+    "timestamp": "2017-07-07 14:55:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.986,
+      "f1_attack": 0.993,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v25",
+    "model_path": "models\\versions\\adaptive_v25.pkl",
+    "position": 172799,
+    "timestamp": "2017-07-07 14:55:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.9805,
+      "f1_attack": 0.9902,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v26",
+    "model_path": "models\\versions\\adaptive_v26.pkl",
+    "position": 173233,
+    "timestamp": "2017-07-07 14:55:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.9595,
+      "f1_attack": 0.9793,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v27",
+    "model_path": "models\\versions\\adaptive_v27.pkl",
+    "position": 173919,
+    "timestamp": "2017-07-07 14:55:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.918,
+      "f1_attack": 0.9572,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v28",
+    "model_path": "models\\versions\\adaptive_v28.pkl",
+    "position": 174928,
+    "timestamp": "2017-07-07 14:55:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.901,
+      "f1_attack": 0.9479,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v29",
+    "model_path": "models\\versions\\adaptive_v29.pkl",
+    "position": 176191,
+    "timestamp": "2017-07-07 14:56:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.958,
+      "f1_attack": 0.9785,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v30",
+    "model_path": "models\\versions\\adaptive_v30.pkl",
+    "position": 176225,
+    "timestamp": "2017-07-07 14:56:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.9415,
+      "f1_attack": 0.9699,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v31",
+    "model_path": "models\\versions\\adaptive_v31.pkl",
+    "position": 178271,
+    "timestamp": "2017-07-07 15:08:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.0195,
+      "f1_attack": 0.0383,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v32",
+    "model_path": "models\\versions\\adaptive_v32.pkl",
+    "position": 178285,
+    "timestamp": "2017-07-07 15:08:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.026,
+      "f1_attack": 0.0507,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v33",
+    "model_path": "models\\versions\\adaptive_v33.pkl",
+    "position": 179295,
+    "timestamp": "2017-07-07 15:08:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.4105,
+      "f1_attack": 0.5821,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v34",
+    "model_path": "models\\versions\\adaptive_v34.pkl",
+    "position": 179446,
+    "timestamp": "2017-07-07 15:08:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.4855,
+      "f1_attack": 0.6537,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v35",
+    "model_path": "models\\versions\\adaptive_v35.pkl",
+    "position": 180383,
+    "timestamp": "2017-07-07 15:10:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.827,
+      "f1_attack": 0.9053,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v36",
+    "model_path": "models\\versions\\adaptive_v36.pkl",
+    "position": 180463,
+    "timestamp": "2017-07-07 15:10:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.796,
+      "f1_attack": 0.8864,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v37",
+    "model_path": "models\\versions\\adaptive_v37.pkl",
+    "position": 183455,
+    "timestamp": "2017-07-07 15:22:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.018,
+      "f1_attack": 0.0354,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v38",
+    "model_path": "models\\versions\\adaptive_v38.pkl",
+    "position": 183471,
+    "timestamp": "2017-07-07 15:22:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.0255,
+      "f1_attack": 0.0497,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v39",
+    "model_path": "models\\versions\\adaptive_v39.pkl",
+    "position": 184479,
+    "timestamp": "2017-07-07 15:22:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.4015,
+      "f1_attack": 0.573,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v40",
+    "model_path": "models\\versions\\adaptive_v40.pkl",
+    "position": 184526,
+    "timestamp": "2017-07-07 15:22:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.402,
+      "f1_attack": 0.5735,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v41",
+    "model_path": "models\\versions\\adaptive_v41.pkl",
+    "position": 185599,
+    "timestamp": "2017-07-07 15:23:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.7245,
+      "f1_attack": 0.8402,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v42",
+    "model_path": "models\\versions\\adaptive_v42.pkl",
+    "position": 185854,
+    "timestamp": "2017-07-07 15:24:00",
+    "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.7365,
+      "f1_attack": 0.8483,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v43",
+    "model_path": "models\\versions\\adaptive_v43.pkl",
+    "position": 191103,
+    "timestamp": "2017-07-07 15:56:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.0155,
+      "f1_attack": 0.0305,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v44",
+    "model_path": "models\\versions\\adaptive_v44.pkl",
+    "position": 191123,
+    "timestamp": "2017-07-07 15:56:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.0255,
+      "f1_attack": 0.0497,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v45",
+    "model_path": "models\\versions\\adaptive_v45.pkl",
+    "position": 193471,
+    "timestamp": "2017-07-07 15:57:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.869,
+      "f1_attack": 0.9299,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v46",
+    "model_path": "models\\versions\\adaptive_v46.pkl",
+    "position": 193506,
+    "timestamp": "2017-07-07 15:57:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.8515,
+      "f1_attack": 0.9198,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v47",
+    "model_path": "models\\versions\\adaptive_v47.pkl",
+    "position": 195295,
+    "timestamp": "2017-07-07 15:58:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.737,
+      "f1_attack": 0.8486,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v48",
+    "model_path": "models\\versions\\adaptive_v48.pkl",
+    "position": 195331,
+    "timestamp": "2017-07-07 15:58:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.719,
+      "f1_attack": 0.8365,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v49",
+    "model_path": "models\\versions\\adaptive_v49.pkl",
+    "position": 197247,
+    "timestamp": "2017-07-07 15:59:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.677,
+      "f1_attack": 0.8074,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v50",
+    "model_path": "models\\versions\\adaptive_v50.pkl",
+    "position": 197280,
+    "timestamp": "2017-07-07 15:59:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.661,
+      "f1_attack": 0.7959,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v51",
+    "model_path": "models\\versions\\adaptive_v51.pkl",
+    "position": 199135,
+    "timestamp": "2017-07-07 16:00:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.7,
+      "f1_attack": 0.8235,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v52",
+    "model_path": "models\\versions\\adaptive_v52.pkl",
+    "position": 199166,
+    "timestamp": "2017-07-07 16:00:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.6845,
+      "f1_attack": 0.8127,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v53",
+    "model_path": "models\\versions\\adaptive_v53.pkl",
+    "position": 201055,
+    "timestamp": "2017-07-07 16:01:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.727,
+      "f1_attack": 0.8419,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v54",
+    "model_path": "models\\versions\\adaptive_v54.pkl",
+    "position": 201080,
+    "timestamp": "2017-07-07 16:01:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.7145,
+      "f1_attack": 0.8335,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v55",
+    "model_path": "models\\versions\\adaptive_v55.pkl",
+    "position": 202879,
+    "timestamp": "2017-07-07 16:02:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.763,
+      "f1_attack": 0.8656,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v56",
+    "model_path": "models\\versions\\adaptive_v56.pkl",
+    "position": 202918,
+    "timestamp": "2017-07-07 16:02:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.7435,
+      "f1_attack": 0.8529,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v57",
+    "model_path": "models\\versions\\adaptive_v57.pkl",
+    "position": 204543,
+    "timestamp": "2017-07-07 16:03:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.839,
+      "f1_attack": 0.9125,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v58",
+    "model_path": "models\\versions\\adaptive_v58.pkl",
+    "position": 204568,
+    "timestamp": "2017-07-07 16:03:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.8265,
+      "f1_attack": 0.905,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v59",
+    "model_path": "models\\versions\\adaptive_v59.pkl",
+    "position": 206207,
+    "timestamp": "2017-07-07 16:04:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.791,
+      "f1_attack": 0.8833,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v60",
+    "model_path": "models\\versions\\adaptive_v60.pkl",
+    "position": 206244,
+    "timestamp": "2017-07-07 16:04:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.7725,
+      "f1_attack": 0.8717,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v61",
+    "model_path": "models\\versions\\adaptive_v61.pkl",
+    "position": 207807,
+    "timestamp": "2017-07-07 16:05:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.8195,
+      "f1_attack": 0.9008,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v62",
+    "model_path": "models\\versions\\adaptive_v62.pkl",
+    "position": 207844,
+    "timestamp": "2017-07-07 16:05:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.801,
+      "f1_attack": 0.8895,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v63",
+    "model_path": "models\\versions\\adaptive_v63.pkl",
+    "position": 209471,
+    "timestamp": "2017-07-07 16:06:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.756,
+      "f1_attack": 0.861,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v64",
+    "model_path": "models\\versions\\adaptive_v64.pkl",
+    "position": 209491,
+    "timestamp": "2017-07-07 16:06:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.7465,
+      "f1_attack": 0.8549,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v65",
+    "model_path": "models\\versions\\adaptive_v65.pkl",
+    "position": 211135,
+    "timestamp": "2017-07-07 16:07:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.757,
+      "f1_attack": 0.8617,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v66",
+    "model_path": "models\\versions\\adaptive_v66.pkl",
+    "position": 211154,
+    "timestamp": "2017-07-07 16:07:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.7475,
+      "f1_attack": 0.8555,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v67",
+    "model_path": "models\\versions\\adaptive_v67.pkl",
+    "position": 212927,
+    "timestamp": "2017-07-07 16:08:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.718,
+      "f1_attack": 0.8359,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v68",
+    "model_path": "models\\versions\\adaptive_v68.pkl",
+    "position": 212967,
+    "timestamp": "2017-07-07 16:08:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.698,
+      "f1_attack": 0.8221,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v69",
+    "model_path": "models\\versions\\adaptive_v69.pkl",
+    "position": 214751,
+    "timestamp": "2017-07-07 16:09:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.7285,
+      "f1_attack": 0.8429,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v70",
+    "model_path": "models\\versions\\adaptive_v70.pkl",
+    "position": 214783,
+    "timestamp": "2017-07-07 16:09:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.7125,
+      "f1_attack": 0.8321,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v71",
+    "model_path": "models\\versions\\adaptive_v71.pkl",
+    "position": 216543,
+    "timestamp": "2017-07-07 16:10:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.7205,
+      "f1_attack": 0.8375,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v72",
+    "model_path": "models\\versions\\adaptive_v72.pkl",
+    "position": 216575,
+    "timestamp": "2017-07-07 16:10:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.7045,
+      "f1_attack": 0.8266,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v73",
+    "model_path": "models\\versions\\adaptive_v73.pkl",
+    "position": 218271,
+    "timestamp": "2017-07-07 16:11:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.756,
+      "f1_attack": 0.861,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v74",
+    "model_path": "models\\versions\\adaptive_v74.pkl",
+    "position": 218292,
+    "timestamp": "2017-07-07 16:11:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.7455,
+      "f1_attack": 0.8542,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v75",
+    "model_path": "models\\versions\\adaptive_v75.pkl",
+    "position": 220191,
+    "timestamp": "2017-07-07 16:12:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.68,
+      "f1_attack": 0.8095,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v76",
+    "model_path": "models\\versions\\adaptive_v76.pkl",
+    "position": 220229,
+    "timestamp": "2017-07-07 16:12:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.661,
+      "f1_attack": 0.7959,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v77",
+    "model_path": "models\\versions\\adaptive_v77.pkl",
+    "position": 221951,
+    "timestamp": "2017-07-07 16:13:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.7535,
+      "f1_attack": 0.8594,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v78",
+    "model_path": "models\\versions\\adaptive_v78.pkl",
+    "position": 221974,
+    "timestamp": "2017-07-07 16:13:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.742,
+      "f1_attack": 0.8519,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v79",
+    "model_path": "models\\versions\\adaptive_v79.pkl",
+    "position": 224191,
+    "timestamp": "2017-07-07 16:14:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.6435,
+      "f1_attack": 0.7831,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v80",
+    "model_path": "models\\versions\\adaptive_v80.pkl",
+    "position": 224216,
+    "timestamp": "2017-07-07 16:14:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.6435,
+      "f1_attack": 0.7831,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v81",
+    "model_path": "models\\versions\\adaptive_v81.pkl",
+    "position": 226015,
+    "timestamp": "2017-07-07 16:15:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (ADWIN)",
+    "rolling_metrics": {
+      "accuracy": 0.701,
+      "f1_attack": 0.8242,
+      "recall_attack": 1.0
+    }
+  },
+  {
+    "version": "v82",
+    "model_path": "models\\versions\\adaptive_v82.pkl",
+    "position": 226037,
+    "timestamp": "2017-07-07 16:15:00",
+    "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "trigger": "drift_detected (Page-Hinkley)",
+    "rolling_metrics": {
+      "accuracy": 0.69,
+      "f1_attack": 0.8166,
+      "recall_attack": 1.0
+    }
+  }
+]

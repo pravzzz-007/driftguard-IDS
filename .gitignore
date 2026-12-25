@@ -1,0 +1,19 @@
+# Raw CICIDS2017 dataset (never upload 1.2 GB raw CSVs)
+TrafficLabelling/
+GeneratedLabelledFlows.zip
+
+# Local databases & secrets
+app/database/*.db
+.env
+*.log
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Keep only v1 warmup snapshot; ignore 80+ intermediate version pkl files in git
+models/versions/adaptive_v[2-9].pkl
+models/versions/adaptive_v[0-9][0-9].pkl
+models/versions/adaptive_v[0-9][0-9][0-9].pkl

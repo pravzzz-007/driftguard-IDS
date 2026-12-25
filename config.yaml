@@ -1,0 +1,85 @@
+project:
+  name: DriftGuard
+  version: 0.2.0
+  random_seed: 42
+
+dataset:
+  name: CICIDS2017
+  raw_dir: "TrafficLabelling"
+  processed_dir: "data/processed"
+  reports_dir: "data/reports"
+  chunk_size: 100000
+  encoding_candidates:
+    - utf-8
+    - cp1252
+    - latin1
+  chronological_files:
+    - name: "Monday-WorkingHours.pcap_ISCX.csv"
+      encoding: "utf-8"
+      day: "Monday"
+    - name: "Tuesday-WorkingHours.pcap_ISCX.csv"
+      encoding: "utf-8"
+      day: "Tuesday"
+    - name: "Wednesday-workingHours.pcap_ISCX.csv"
+      encoding: "utf-8"
+      day: "Wednesday"
+    - name: "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+      encoding: "cp1252"
+      day: "Thursday"
+    - name: "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv"
+      encoding: "utf-8"
+      day: "Thursday"
+    - name: "Friday-WorkingHours-Morning.pcap_ISCX.csv"
+      encoding: "utf-8"
+      day: "Friday"
+    - name: "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+      encoding: "utf-8"
+      day: "Friday"
+    - name: "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+      encoding: "utf-8"
+      day: "Friday"
+
+columns:
+  identifier_candidates:
+    - Flow ID
+    - Source IP
+    - Source Port
+    - Destination IP
+    - Destination Port
+    - Timestamp
+  constant_columns:
+    - Bwd Avg Bulk Rate
+    - Bwd Avg Bytes/Bulk
+    - Bwd Avg Packets/Bulk
+    - Bwd PSH Flags
+    - Bwd URG Flags
+    - Fwd Avg Bulk Rate
+    - Fwd Avg Bytes/Bulk
+    - Fwd Avg Packets/Bulk
+  duplicate_columns:
+    - Fwd Header Length.1
+  label_column: Label
+  timestamp_column: Timestamp
+
+static_ids:
+  models_dir: "models/static"
+  train_sample_cap: 350000
+  top_k_features: 40
+  temporal_train_days:
+    - Monday
+    - Tuesday
+    - Wednesday
+  temporal_test_days:
+    - Thursday
+    - Friday
+
+adaptive_ids:
+  models_dir: "models/adaptive"
+  versions_dir: "models/versions"
+  stream_stride: 5
+  warmup_stride: 5
+  window_size: 2000
+  adwin_delta: 0.002
+  ph_threshold: 50.0
+  cooldown_samples: 1000
+

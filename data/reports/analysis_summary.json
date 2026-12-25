@@ -1,0 +1,443 @@
+{
+  "chronological_order": [
+    {
+      "order": 1,
+      "file_name": "Monday-WorkingHours.pcap_ISCX.csv",
+      "rows": 529918,
+      "min_ts": "2017-07-03T01:00:01",
+      "max_ts": "2017-07-03T12:59:58",
+      "monotonic": false
+    },
+    {
+      "order": 2,
+      "file_name": "Tuesday-WorkingHours.pcap_ISCX.csv",
+      "rows": 445909,
+      "min_ts": "2017-07-04T01:00:00",
+      "max_ts": "2017-07-04T12:59:00",
+      "monotonic": false
+    },
+    {
+      "order": 3,
+      "file_name": "Wednesday-workingHours.pcap_ISCX.csv",
+      "rows": 692703,
+      "min_ts": "2017-07-05T01:00:00",
+      "max_ts": "2017-07-05T12:59:00",
+      "monotonic": false
+    },
+    {
+      "order": 4,
+      "file_name": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "rows": 288602,
+      "min_ts": "2017-07-06T01:00:00",
+      "max_ts": "2017-07-06T05:04:00",
+      "monotonic": true
+    },
+    {
+      "order": 5,
+      "file_name": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "rows": 458968,
+      "min_ts": "2017-07-06T08:59:00",
+      "max_ts": "2017-07-06T12:59:00",
+      "monotonic": true
+    },
+    {
+      "order": 6,
+      "file_name": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "rows": 286467,
+      "min_ts": "2017-07-07T01:00:00",
+      "max_ts": "2017-07-07T03:29:00",
+      "monotonic": true
+    },
+    {
+      "order": 7,
+      "file_name": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "rows": 225745,
+      "min_ts": "2017-07-07T03:30:00",
+      "max_ts": "2017-07-07T05:02:00",
+      "monotonic": true
+    },
+    {
+      "order": 8,
+      "file_name": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "rows": 191033,
+      "min_ts": "2017-07-07T08:59:00",
+      "max_ts": "2017-07-07T12:59:00",
+      "monotonic": true
+    }
+  ],
+  "feature_stats": {
+    "constant_columns": [
+      "Bwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd PSH Flags",
+      "Bwd URG Flags",
+      "Fwd Avg Bulk Rate",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk"
+    ],
+    "negative_value_columns": {
+      "Bwd Header Length": 22,
+      "Flow Bytes/s": 85,
+      "Flow Duration": 115,
+      "Flow IAT Max": 115,
+      "Flow IAT Mean": 115,
+      "Flow IAT Min": 2891,
+      "Flow Packets/s": 115,
+      "Fwd Header Length": 35,
+      "Fwd Header Length.1": 35,
+      "Fwd IAT Min": 17,
+      "Init_Win_bytes_backward": 1441552,
+      "Init_Win_bytes_forward": 1001189,
+      "min_seg_size_forward": 35
+    },
+    "feature_ranges": {
+      "ACK Flag Count": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "Active Max": {
+        "min": 0.0,
+        "max": 110000000.0
+      },
+      "Active Mean": {
+        "min": 0.0,
+        "max": 110000000.0
+      },
+      "Active Min": {
+        "min": 0.0,
+        "max": 110000000.0
+      },
+      "Active Std": {
+        "min": 0.0,
+        "max": 74200000.0
+      },
+      "Average Packet Size": {
+        "min": 0.0,
+        "max": 3893.333333
+      },
+      "Avg Bwd Segment Size": {
+        "min": 0.0,
+        "max": 5800.5
+      },
+      "Avg Fwd Segment Size": {
+        "min": 0.0,
+        "max": 5940.857143
+      },
+      "Bwd Avg Bulk Rate": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "Bwd Avg Bytes/Bulk": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "Bwd Avg Packets/Bulk": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "Bwd Header Length": {
+        "min": -1073741320.0,
+        "max": 5838440.0
+      },
+      "Bwd IAT Max": {
+        "min": 0.0,
+        "max": 120000000.0
+      },
+      "Bwd IAT Mean": {
+        "min": 0.0,
+        "max": 120000000.0
+      },
+      "Bwd IAT Min": {
+        "min": 0.0,
+        "max": 120000000.0
+      },
+      "Bwd IAT Std": {
+        "min": 0.0,
+        "max": 84418013.7826341
+      },
+      "Bwd IAT Total": {
+        "min": 0.0,
+        "max": 120000000.0
+      },
+      "Bwd PSH Flags": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "Bwd Packet Length Max": {
+        "min": 0.0,
+        "max": 19530.0
+      },
+      "Bwd Packet Length Mean": {
+        "min": 0.0,
+        "max": 5800.5
+      },
+      "Bwd Packet Length Min": {
+        "min": 0.0,
+        "max": 2896.0
+      },
+      "Bwd Packet Length Std": {
+        "min": 0.0,
+        "max": 8194.660487
+      },
+      "Bwd Packets/s": {
+        "min": 0.0,
+        "max": 2000000.0
+      },
+      "Bwd URG Flags": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "CWE Flag Count": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "Destination Port": {
+        "min": 0.0,
+        "max": 65535.0
+      },
+      "Down/Up Ratio": {
+        "min": 0.0,
+        "max": 156.0
+      },
+      "ECE Flag Count": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "FIN Flag Count": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "Flow Bytes/s": {
+        "min": -261000000.0,
+        "max": 2071000000.0
+      },
+      "Flow Duration": {
+        "min": -13.0,
+        "max": 119999998.0
+      },
+      "Flow IAT Max": {
+        "min": -13.0,
+        "max": 120000000.0
+      },
+      "Flow IAT Mean": {
+        "min": -13.0,
+        "max": 120000000.0
+      },
+      "Flow IAT Min": {
+        "min": -14.0,
+        "max": 120000000.0
+      },
+      "Flow IAT Std": {
+        "min": 0.0,
+        "max": 84800261.56640792
+      },
+      "Flow Packets/s": {
+        "min": -2000000.0,
+        "max": 4000000.0
+      },
+      "Fwd Avg Bulk Rate": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "Fwd Avg Bytes/Bulk": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "Fwd Avg Packets/Bulk": {
+        "min": 0.0,
+        "max": 0.0
+      },
+      "Fwd Header Length": {
+        "min": -32212234632.0,
+        "max": 4644908.0
+      },
+      "Fwd Header Length.1": {
+        "min": -32212234632.0,
+        "max": 4644908.0
+      },
+      "Fwd IAT Max": {
+        "min": 0.0,
+        "max": 120000000.0
+      },
+      "Fwd IAT Mean": {
+        "min": 0.0,
+        "max": 120000000.0
+      },
+      "Fwd IAT Min": {
+        "min": -12.0,
+        "max": 120000000.0
+      },
+      "Fwd IAT Std": {
+        "min": 0.0,
+        "max": 84602929.27698219
+      },
+      "Fwd IAT Total": {
+        "min": 0.0,
+        "max": 120000000.0
+      },
+      "Fwd PSH Flags": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "Fwd Packet Length Max": {
+        "min": 0.0,
+        "max": 24820.0
+      },
+      "Fwd Packet Length Mean": {
+        "min": 0.0,
+        "max": 5940.857143
+      },
+      "Fwd Packet Length Min": {
+        "min": 0.0,
+        "max": 2325.0
+      },
+      "Fwd Packet Length Std": {
+        "min": 0.0,
+        "max": 7125.596845843696
+      },
+      "Fwd Packets/s": {
+        "min": 0.0,
+        "max": 3000000.0
+      },
+      "Fwd URG Flags": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "Idle Max": {
+        "min": 0.0,
+        "max": 120000000.0
+      },
+      "Idle Mean": {
+        "min": 0.0,
+        "max": 120000000.0
+      },
+      "Idle Min": {
+        "min": 0.0,
+        "max": 120000000.0
+      },
+      "Idle Std": {
+        "min": 0.0,
+        "max": 76900000.0
+      },
+      "Init_Win_bytes_backward": {
+        "min": -1.0,
+        "max": 65535.0
+      },
+      "Init_Win_bytes_forward": {
+        "min": -1.0,
+        "max": 65535.0
+      },
+      "Max Packet Length": {
+        "min": 0.0,
+        "max": 24820.0
+      },
+      "Min Packet Length": {
+        "min": 0.0,
+        "max": 1448.0
+      },
+      "PSH Flag Count": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "Packet Length Mean": {
+        "min": 0.0,
+        "max": 3337.142857
+      },
+      "Packet Length Std": {
+        "min": 0.0,
+        "max": 4731.522394
+      },
+      "Packet Length Variance": {
+        "min": 0.0,
+        "max": 22400000.0
+      },
+      "Protocol": {
+        "min": 0.0,
+        "max": 17.0
+      },
+      "RST Flag Count": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "SYN Flag Count": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "Source Port": {
+        "min": 0.0,
+        "max": 65535.0
+      },
+      "Subflow Bwd Bytes": {
+        "min": 0.0,
+        "max": 655453030.0
+      },
+      "Subflow Bwd Packets": {
+        "min": 0.0,
+        "max": 291922.0
+      },
+      "Subflow Fwd Bytes": {
+        "min": 0.0,
+        "max": 12870338.0
+      },
+      "Subflow Fwd Packets": {
+        "min": 1.0,
+        "max": 219759.0
+      },
+      "Total Backward Packets": {
+        "min": 0.0,
+        "max": 291922.0
+      },
+      "Total Fwd Packets": {
+        "min": 1.0,
+        "max": 219759.0
+      },
+      "Total Length of Bwd Packets": {
+        "min": 0.0,
+        "max": 655453030.0
+      },
+      "Total Length of Fwd Packets": {
+        "min": 0.0,
+        "max": 12900000.0
+      },
+      "URG Flag Count": {
+        "min": 0.0,
+        "max": 1.0
+      },
+      "act_data_pkt_fwd": {
+        "min": 0.0,
+        "max": 213557.0
+      },
+      "min_seg_size_forward": {
+        "min": -536870661.0,
+        "max": 138.0
+      }
+    }
+  },
+  "leakage_risks": [
+    {
+      "column": "Flow ID",
+      "reason": "Unique flow identifier encoding IPs, ports, and protocol; memorizes specific flows."
+    },
+    {
+      "column": "Source IP",
+      "reason": "Host IP address; causes model to memorize lab attacker/victim IPs rather than traffic behavior."
+    },
+    {
+      "column": "Source Port",
+      "reason": "Ephemeral/service port; can act as a proxy for lab script behavior if not carefully justified."
+    },
+    {
+      "column": "Destination IP",
+      "reason": "Target IP address; leaks lab network topology and target servers."
+    },
+    {
+      "column": "Destination Port",
+      "reason": "Service port; useful domain signal (e.g., 80/443/22), but can overfit to lab services\u2014evaluate with and without."
+    },
+    {
+      "column": "Timestamp",
+      "reason": "Exact capture time; must be preserved for chronological streaming/drift, NEVER used as an input feature (direct temporal leakage)."
+    }
+  ]
+}
